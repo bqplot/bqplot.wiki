@@ -12,3 +12,4 @@ Welcome to the bqplot wiki!
 * A canvas based `Image` mark
 * Support for better color schemes
 * Updated documentation and richer example applications
+* Tooltips taking arbitrary data rather than object attributes
