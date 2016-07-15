@@ -11,5 +11,6 @@ Welcome to the bqplot wiki!
 * Compatibility with jupyter lab
 * A canvas based `Image` mark
 * Support for better color schemes
+* Area charts and heatmaps
 * Updated documentation and richer example applications
 * Tooltips taking arbitrary data rather than object attributes
